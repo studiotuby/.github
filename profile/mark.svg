@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>studio tuby</title>
+  <rect width="32" height="32" rx="8" fill="#0B0B0D"/>
+  <!-- the t's foot stroke runs along y=25.5 (bottom edge 27.2); the dot's bottom edge sits on that same line.
+       The t and the dot together span x 5.2-26.7: centred in the square. -->
+  <path d="M11.4 6v14.3c0 3.4 1.8 5.2 4.9 5.2h2.2" fill="none" stroke="#F2F0EB" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M6.8 12.4h11.2" fill="none" stroke="#F2F0EB" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="24" cy="24.5" r="2.7" fill="#FFB547"/>
+</svg>

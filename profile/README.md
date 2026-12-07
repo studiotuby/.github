@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://studiotuby.com/img/mark.svg" width="72" height="72" alt="Studio Tuby">
+  <img src="./mark.svg" width="72" height="72" alt="Studio Tuby">
 </p>
 
 <h3 align="center">Studio Tuby</h3>
