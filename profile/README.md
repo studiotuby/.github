@@ -4,7 +4,7 @@
 
 <h3 align="center">Studio Tuby</h3>
 <p align="center">A design and development studio for digital products.<br>We define, design and build them, from the first spec to a product people use.</p>
-<p align="center"><a href="https://studiotuby.com">studiotuby.com</a> · <a href="https://studiotuby.com/quote.html">Get a quote</a></p>
+<p align="center"><a href="https://studiotuby.com">studiotuby.com</a> · <a href="mailto:hello@studiotuby.com">Let's talk</a></p>
 
 ---
 
@@ -23,4 +23,4 @@ Product strategy and UX/UI · web, mobile and desktop apps · games and real-tim
 
 ---
 
-<p dir="rtl" align="center">סטודיו לעיצוב ופיתוח מוצרים דיגיטליים. אנחנו מאפיינים, מעצבים ובונים – מהאפיון הראשון ועד מוצר שעובד באוויר.<br><a href="https://studiotuby.com">studiotuby.com</a></p>
+<p dir="rtl" align="center">סטודיו לעיצוב ופיתוח מוצרים דיגיטליים. אנחנו מאפיינים, מעצבים ובונים – מהאפיון הראשון ועד מוצר שעובד באוויר.<br><a href="https://studiotuby.com">studiotuby.com</a> · <a href="mailto:hello@studiotuby.com">בואו נדבר</a></p>
